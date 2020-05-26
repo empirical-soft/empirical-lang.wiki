@@ -37,7 +37,7 @@ $ git push upstream master --tags
 
 Check the [Releases page](https://github.com/empirical-soft/empirical-lang/releases) to ensure that the binaries are present. (This takes a while since the CI must rebuild everything.)
 
-Then update the [website](https://www.empirical-soft.com):
+Then update the [website](https://github.com/empirical-soft/empirical-soft.github.io):
 
 ```
 $ make website
